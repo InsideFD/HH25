@@ -1,0 +1,26 @@
+# Базы данных
+*.db
+*.sqlite3
+
+# Файлы конфигурации с паролями
+config.py
+.env
+*.ini
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Распределенные файлы
+dist/
+build/
+
+# Логи
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
